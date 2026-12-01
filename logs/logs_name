@@ -32,3 +32,73 @@ weighted avg       0.84      0.84      0.84       156
 2026-11-27 12:43:59,780 | INFO | ML Model has been loaded from C:\Users\user\Downloads\heart-disease-project\models\heartpredmodel.joblib
 2026-11-27 12:50:23,992 | INFO | Model Provided Prediction:0 ,with probability: 0.4012704307724913
 2026-11-27 12:50:26,494 | INFO | Model Provided Prediction:0 ,with probability: 0.40127043077249136
+2026-12-01 17:37:28,855 | INFO | Dataset with shape (1025, 14) has been loaded from C:\Users\user\Downloads\heart-disease-project\dataset\heart.csv
+2026-12-01 17:37:28,861 | INFO | Train set shape: (869, 13), Test set shape: (156, 13)
+2026-12-01 17:37:30,798 | INFO | Model training completed.
+2026-12-01 17:37:31,234 | INFO | Train Accuracy: 0.906 | Test Accuracy: 0.840
+2026-12-01 17:37:31,234 | INFO | Train Recall: 0.943 | Test Recall: 0.897
+2026-12-01 17:37:31,235 | INFO | Train F1-Score: 0.910 | Test F1-Score: 0.862
+2026-12-01 17:37:31,235 | INFO | Classification Report for Train Set:
+2026-12-01 17:37:31,242 | INFO | 
+              precision    recall  f1-score   support
+
+           0       0.94      0.87      0.90       430
+           1       0.88      0.94      0.91       439
+
+    accuracy                           0.91       869
+   macro avg       0.91      0.91      0.91       869
+weighted avg       0.91      0.91      0.91       869
+
+2026-12-01 17:37:31,242 | INFO | Classification Report for Test Set:
+2026-12-01 17:37:31,252 | INFO | 
+              precision    recall  f1-score   support
+
+           0       0.85      0.77      0.81        69
+           1       0.83      0.90      0.86        87
+
+    accuracy                           0.84       156
+   macro avg       0.84      0.83      0.84       156
+weighted avg       0.84      0.84      0.84       156
+
+2026-12-01 17:37:31,556 | INFO | Trained model saved at C:\Users\user\Downloads\heart-disease-project\models\heartpredmodel.joblib
+2026-12-01 17:37:47,774 | INFO | ML Model has been loaded from C:\Users\user\Downloads\heart-disease-project\models\heartpredmodel.joblib
+2026-12-01 17:38:13,738 | INFO | ML Model has been loaded from C:\Users\user\Downloads\heart-disease-project\models\heartpredmodel.joblib
+2026-12-01 17:39:33,411 | INFO | Model Provided Prediction:1 ,with probability: 0.7921721236184146
+2026-12-01 20:17:29,547 | INFO | Model Provided Prediction:1 ,with probability: 0.7921721236184144
+2026-12-01 20:18:04,739 | INFO | Model Provided Prediction:1 ,with probability: 0.915563149880316
+2026-12-01 20:18:37,212 | INFO | Model Provided Prediction:1 ,with probability: 0.6423786699417735
+2026-12-01 20:19:03,420 | INFO | Model Provided Prediction:1 ,with probability: 0.599700464041643
+2026-12-01 20:19:24,207 | INFO | Model Provided Prediction:0 ,with probability: 0.15629352625576562
+2026-12-01 20:19:40,460 | INFO | Model Provided Prediction:1 ,with probability: 0.7902586385830913
+2026-12-01 20:23:58,617 | INFO | Model Provided Prediction:1 ,with probability: 0.7902586385830913
+2026-12-01 20:45:35,068 | INFO | Model Provided Prediction:0 ,with probability: 0.19560332962565513
+2026-12-01 20:51:14,045 | INFO | Dataset with shape (1025, 14) has been loaded from C:\Users\user\Downloads\heart-disease-project\dataset\heart.csv
+2026-12-01 20:51:14,063 | INFO | Train set shape: (869, 13), Test set shape: (156, 13)
+2026-12-01 20:51:15,607 | INFO | Model training completed.
+2026-12-01 20:51:15,954 | INFO | Train Accuracy: 0.906 | Test Accuracy: 0.840
+2026-12-01 20:51:15,955 | INFO | Train Recall: 0.943 | Test Recall: 0.897
+2026-12-01 20:51:15,955 | INFO | Train F1-Score: 0.910 | Test F1-Score: 0.862
+2026-12-01 20:51:15,956 | INFO | Classification Report for Train Set:
+2026-12-01 20:51:15,965 | INFO | 
+              precision    recall  f1-score   support
+
+           0       0.94      0.87      0.90       430
+           1       0.88      0.94      0.91       439
+
+    accuracy                           0.91       869
+   macro avg       0.91      0.91      0.91       869
+weighted avg       0.91      0.91      0.91       869
+
+2026-12-01 20:51:15,965 | INFO | Classification Report for Test Set:
+2026-12-01 20:51:15,976 | INFO | 
+              precision    recall  f1-score   support
+
+           0       0.85      0.77      0.81        69
+           1       0.83      0.90      0.86        87
+
+    accuracy                           0.84       156
+   macro avg       0.84      0.83      0.84       156
+weighted avg       0.84      0.84      0.84       156
+
+2026-12-01 20:51:16,285 | INFO | Trained model saved at C:\Users\user\Downloads\heart-disease-project\models\heartpredmodel.joblib
+2026-12-01 20:51:40,386 | INFO | ML Model has been loaded from C:\Users\user\Downloads\heart-disease-project\models\heartpredmodel.joblib

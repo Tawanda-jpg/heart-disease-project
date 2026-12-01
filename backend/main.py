@@ -44,4 +44,6 @@ def predict_heart_disease(input_data : HeartDiseaseInput):
             else "No Heart Disease Detected"
         )
 
-    }
+    } 
+
+
